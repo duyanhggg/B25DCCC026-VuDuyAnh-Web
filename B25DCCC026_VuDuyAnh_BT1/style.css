@@ -1,0 +1,332 @@
+/* ==========================================================================
+   BÀI TẬP THỰC HÀNH 1 - LẬP TRÌNH WEB
+   Sinh viên: Vũ Duy Anh - MSSV: B25DCCC026
+   File: style.css (Được thiết kế riêng biệt, độc nhất)
+   ========================================================================== */
+
+/* 1. Reset và cài đặt biến màu CSS */
+:root {
+    --bg-page: #f8fafc;
+    --text-primary: #0f172a;
+    --text-muted: #64748b;
+    --card-bg: #ffffff;
+    --card-border: #e2e8f0;
+    --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+    --header-bg: #881337; /* Đỏ rượu vang sang trọng, đậm chất riêng */
+    --header-text: #ffffff;
+    --accent-color: #e11d48;
+    --accent-light: #ffe4e6;
+    --badge-bg: #f1f5f9;
+    --footer-bg: #0f172a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. HEADER & THANH ĐIỀU HƯỚNG NAV */
+header {
+    background: linear-gradient(135deg, #881337 0%, #be123c 100%);
+    color: var(--header-text);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(136, 19, 55, 0.2);
+}
+
+.header-inner {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.brand-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-avatar {
+    width: 44px;
+    height: 44px;
+    background: #ffffff;
+    color: #881337;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.15rem;
+    letter-spacing: -0.5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.brand-info h1 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.brand-info span {
+    font-size: 0.8rem;
+    opacity: 0.9;
+    letter-spacing: 0.3px;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1.25rem;
+}
+
+.nav-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Nút đổi màu nền */
+.btn-theme {
+    background-color: #ffffff;
+    color: #881337;
+    border: none;
+    outline: none;
+    padding: 7px 16px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    border-radius: 20px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-theme:hover {
+    background-color: #fff1f2;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.btn-theme:active {
+    transform: translateY(0);
+}
+
+/* 3. PHẦN THÂN TRANG MAIN */
+main {
+    flex: 1;
+    max-width: 1050px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* KHỐI CHÀO MỪNG DÙNG DATE OBJECT */
+.welcome-panel {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 2rem 2.25rem;
+    box-shadow: var(--card-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-panel::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(to bottom, #881337, #e11d48);
+}
+
+.time-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    background-color: var(--accent-light);
+    color: var(--accent-color);
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+#greetingText {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+#greetingQuote {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+}
+
+/* LƯỚI NỘI DUNG PROFILE */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.65fr;
+    gap: 1.75rem;
+}
+
+@media (max-width: 768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card-box {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 1.75rem;
+    box-shadow: var(--card-shadow);
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 2px solid var(--card-border);
+    padding-bottom: 8px;
+}
+
+/* Danh sách chi tiết cá nhân */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.info-table tr {
+    border-bottom: 1px solid var(--card-border);
+}
+
+.info-table tr:last-child {
+    border-bottom: none;
+}
+
+.info-table td {
+    padding: 10px 0;
+    font-size: 0.93rem;
+}
+
+.info-table td.label {
+    color: var(--text-muted);
+    font-weight: 500;
+    width: 40%;
+}
+
+.info-table td.val {
+    color: var(--text-primary);
+    font-weight: 600;
+    text-align: right;
+}
+
+/* Khối giới thiệu kỹ năng & mục tiêu */
+.bio-paragraph {
+    margin-bottom: 1.25rem;
+    font-size: 0.96rem;
+    color: var(--text-primary);
+    line-height: 1.7;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.skill-pill {
+    background-color: var(--badge-bg);
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--card-border);
+}
+
+.highlight-box {
+    background: var(--accent-light);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 0.92rem;
+    color: var(--header-bg);
+    border-left: 4px solid var(--accent-color);
+}
+
+/* 4. CHÂN TRANG FOOTER */
+footer {
+    background-color: var(--footer-bg);
+    color: #94a3b8;
+    padding: 1.75rem 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-inner {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footer-inner strong {
+    color: #f8fafc;
+}

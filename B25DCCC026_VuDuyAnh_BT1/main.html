@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vũ Duy Anh - B25DCCC026 | Bài tập thực hành 1</title>
+    <!-- Nhúng file CSS riêng biệt -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="mainBody">
+
+    <!-- 1. HEADER (Phần đầu trang & Thương hiệu cá nhân) -->
+    <header>
+        <div class="header-inner">
+            <div class="brand-wrapper">
+                <div class="brand-avatar">VDA</div>
+                <div class="brand-info">
+                    <h1>Vũ Duy Anh</h1>
+                    <span>MSSV: B25DCCC026 • UDU</span>
+                </div>
+            </div>
+
+            <!-- NAV (Thanh điều hướng trang) -->
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#welcomePanel">Trang chủ</a></li>
+                    <li><a href="#aboutSection">Giới thiệu</a></li>
+                    <li><a href="#skillsSection">Kỹ năng</a></li>
+                    <!-- Nút bấm Đổi màu nền theo yêu cầu đề bài -->
+                    <li>
+                        <button id="btnToggleBg" class="btn-theme" type="button">
+                            <span id="themeIcon">🌙</span>
+                            <span id="themeLabel">Đổi màu nền</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. MAIN (Phần nội dung chính của trang) -->
+    <main>
+        <!-- KHỐI CHÀO MỪNG TƯƠNG TÁC (Cập nhật động bằng Date trong script.js) -->
+        <section id="welcomePanel" class="welcome-panel">
+            <div class="time-chip">
+                <span>⏱️</span>
+                <span id="currentTime">Đang tải thời gian...</span>
+            </div>
+            <!-- Tiêu đề và nội dung chào mừng thao tác bằng innerText -->
+            <h2 id="greetingText">Xin chào quý thầy cô và các bạn!</h2>
+            <p id="greetingQuote">Chúc bạn một ngày học tập và làm việc thật nhiều cảm hứng và năng lượng tích cực.</p>
+        </section>
+
+        <!-- KHỐI NỘI DUNG PROFILE & THÔNG TIN HỌC TẬP -->
+        <section class="content-grid">
+            <!-- Thẻ 1: Thông tin sinh viên PTIT -->
+            <article id="aboutSection" class="card-box">
+                <h3 class="card-title">📌 Hồ sơ sinh viên</h3>
+                <table class="info-table">
+                    <tbody>
+                        <tr>
+                            <td class="label">Họ và tên:</td>
+                            <td class="val">Vũ Duy Anh</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Mã sinh viên:</td>
+                            <td class="val">B25DCCC026</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Trường:</td>
+                            <td class="val">HV Công nghệ Bưu chính Viễn thông</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Nghành:</td>
+                            <td class="val">Cử nhân CNTT</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Học phần:</td>
+                            <td class="val">Lập trình Web</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Trạng thái:</td>
+                            <td class="val" style="color: #16a34a;">Sinh viên chính quy</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <!-- Thẻ 2: Định hướng, Kỹ năng & Mục tiêu học tập -->
+            <article id="skillsSection" class="card-box">
+                <h3 class="card-title">🚀 Định hướng & Kỹ năng</h3>
+                <p class="bio-paragraph">
+                    Em là sinh viên ngành Công nghệ Thông tin tại PTIT. Bài thực hành này giúp em rèn luyện kỹ năng xây
+                    dựng cấu trúc website chuẩn ngữ nghĩa (HTML5), thiết kế bố cục hài hòa với CSS và lập trình xử lý
+                    tương tác DOM bằng JavaScript thuần.
+                </p>
+
+                <strong>Các công nghệ đang học & trau dồi:</strong>
+                <div class="skills-container">
+                    <span class="skill-pill">HTML5 Semantic</span>
+                    <span class="skill-pill">CSS3 Responsive</span>
+                    <span class="skill-pill">JavaScript ES6</span>
+                    <span class="skill-pill">DOM Manipulation</span>
+                    <span class="skill-pill">Git & GitHub</span>
+                    <span class="skill-pill">Web Design UI/UX</span>
+                </div>
+
+                <div class="highlight-box">
+                    💡 <strong>Mục tiêu:</strong> Nắm vững kiến thức nền tảng về Web, làm chủ các kỹ thuật xử lý sự kiện
+                    và DOM trong JavaScript để phát triển các ứng dụng web chất lượng cao trong tương lai.
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- 3. FOOTER (Chân trang) -->
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 <strong>Vũ Duy Anh - MSSV: B25DCCC026</strong>. Mọi quyền được bảo lưu.</p>
+            <p>Học viện Công nghệ Bưu chính Viễn thông (PTIT) • Bài tập thực hành 1: Trang giới thiệu tương tác</p>
+        </div>
+    </footer>
+
+    <!-- Nhúng file JavaScript xử lý riêng biệt -->
+    <script src="script.js"></script>
+</body>
+
+</html>
