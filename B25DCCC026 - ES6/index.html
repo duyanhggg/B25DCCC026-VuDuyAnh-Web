@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh sách sản phẩm</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+  <header>
+    <h1>Danh Sách Sản Phẩm</h1>
+    <p>Product Catalog - ES6</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Sản phẩm</h2>
+      <br>
+      <div id="productList" class="products"></div>
+    </section>
+
+    <section class="cart">
+      <h2>Giỏ hàng</h2>
+      <br>
+      <div id="cartList"></div>
+
+      <div class="total">
+        Tổng tiền: <span id="cartTotal">0 ₫</span>
+      </div>
+
+      <button id="checkoutBtn">Thanh toán</button>
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
