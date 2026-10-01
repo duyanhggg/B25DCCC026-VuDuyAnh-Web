@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio cá nhân của Vũ Duy Anh, sinh viên Công nghệ thông tin.">
+    <title>Vũ Duy Anh | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="mainBody">
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Về trang chủ">
+            <span class="brand-mark"></span>
+            <span>
+                <strong>Vũ Duy Anh</strong>
+                <small>B25DCCC026 · UDU</small>
+            </span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+        <nav id="siteNav" aria-label="Điều hướng chính">
+            <a href="#about">Giới thiệu</a>
+            <a href="#skills">Kỹ năng</a>
+            <a href="#projects">Dự án</a>
+            <a href="#contact">Liên hệ</a>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Đổi giao diện">☾ <span>Dark mode</span></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero reveal" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">SINH VIÊN CNTT · HÀ NỘI</p>
+                <h1>Xin chào, mình là <em>Vũ Duy Anh.</em></h1>
+                <p class="hero-text">Mình xây dựng những sản phẩm web rõ ràng, dễ dùng và luôn tò mò về cách công nghệ có thể giải quyết những vấn đề thật.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Xem dự án ↓</a>
+                    <a class="button button-quiet" href="#contact">Kết nối với mình</a>
+                </div>
+            </div>
+            <div class="hero-note">
+                <span class="pulse-dot"></span>
+                <span>Đang học và xây dựng</span>
+                <strong id="currentTime">Đang tải thời gian...</strong>
+            </div>
+        </section>
+
+        <section class="about section reveal" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">01 / VỀ MÌNH</p>
+                <h2>Học bằng cách<br><em>làm thật.</em></h2>
+            </div>
+            <div class="about-content">
+                <p>Mình là sinh viên năm 2 ngành Công nghệ thông tin tại Học viện Công nghệ Bưu chính Viễn thông. Mình thích biến những ý tưởng còn thô thành giao diện có cấu trúc, có cảm xúc và hoạt động mượt mà.</p>
+                <dl class="facts">
+                    <div><dt>Trường</dt><dd>PTIT · UDU</dd></div>
+                    <div><dt>Chuyên ngành</dt><dd>Cử nhân CNTT</dd></div>
+                    <div><dt>Trạng thái</dt><dd><span class="status-dot"></span> Đang học</dd></div>
+                    <div><dt>Mục tiêu</dt><dd>Làm chủ công nghệ</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section reveal" id="skills">
+            <div class="section-heading compact">
+                <p class="eyebrow">02 / NĂNG LỰC</p>
+                <h2>Bộ công cụ<br><em>đang lớn lên.</em></h2>
+            </div>
+            <div class="skill-list">
+                <div class="skill-item"><span>01</span><strong>Frontend</strong><p>HTML5 · CSS3 · JavaScript ES6</p></div>
+                <div class="skill-item"><span>02</span><strong>Ngôn ngữ</strong><p>Java · Python · SQL cơ bản</p></div>
+                <div class="skill-item"><span>03</span><strong>Công cụ</strong><p>Git · GitHub · Figma · VS Code</p></div>
+                <div class="skill-item"><span>04</span><strong>Thiết kế</strong><p>Responsive UI · UX fundamentals</p></div>
+            </div>
+        </section>
+
+        <section class="section projects-section reveal" id="projects">
+            <div class="projects-top">
+                <div class="section-heading compact">
+                    <p class="eyebrow">03 / DỰ ÁN</p>
+                    <h2>Những thứ mình<br><em>đã tạo.</em></h2>
+                </div>
+                <div class="project-tools">
+                    <label for="projectSearch">Tìm dự án</label>
+                    <input id="projectSearch" type="search" placeholder="Nhập từ khóa...">
+                </div>
+            </div>
+            <div class="filter-bar" id="filterBar">
+                <button class="filter active" data-filter="all" type="button">Tất cả</button>
+                <button class="filter" data-filter="web" type="button">Web</button>
+                <button class="filter" data-filter="ui" type="button">UI/UX</button>
+                <button class="filter" data-filter="school" type="button">Học tập</button>
+            </div>
+            <div class="project-grid" id="projectGrid">
+                <article class="project-card" data-tags="web ui">
+                    <div class="project-number">01</div>
+                    <h3>Web Nội Thất</h3>
+                    <p>Website giới thiệu và khám phá sản phẩm nội thất với giao diện hiện đại.</p>
+                    <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="https://github.com/duyanhggg/Web-Nha" target="_blank" rel="noopener noreferrer" aria-label="Mở repository Web Nội Thất">GitHub ↗</a>
+                </article>
+                <article class="project-card featured" data-tags="web school">
+                    <div class="project-number">02</div>
+                    <h3>Todo App</h3>
+                    <p>Ứng dụng quản lý công việc, hỗ trợ thêm và xóa task trong ngày.</p>
+                    <div class="project-tags"><span>JavaScript</span><span>CSS</span></div>
+                    <a href="https://github.com/duyanhggg/todo-app" target="_blank" rel="noopener noreferrer" aria-label="Mở repository Todo App">GitHub ↗</a>
+                </article>
+                <article class="project-card" data-tags="school">
+                    <div class="project-number">03</div>
+                    <h3>File Organizer</h3>
+                    <p>Ứng dụng Python tự động phân loại và sắp xếp file trong máy tính theo định dạng.</p>
+                    <div class="project-tags"><span>Python</span><span>Automation</span></div>
+                    <a href="https://github.com/duyanhggg/Project/tree/main/auto-sorter" target="_blank" rel="noopener noreferrer" aria-label="Mở repository File Organizer">GitHub ↗</a>
+                </article>
+            </div>
+            <p class="empty-state" id="emptyState" hidden>Không tìm thấy dự án phù hợp.</p>
+        </section>
+
+        <section class="contact section reveal" id="contact">
+            <div class="section-heading compact">
+                <p class="eyebrow">04 / LIÊN HỆ</p>
+                <h2>Cùng tạo ra điều<br><em>có ích.</em></h2>
+                <p class="contact-intro">Bạn có ý tưởng, một bài tập thú vị hoặc chỉ muốn làm quen? Mình rất vui được nghe.</p>
+            </div>
+            <form id="contactForm" novalidate>
+                <div class="form-row">
+                    <label>Họ và tên<input id="name" name="name" type="text" placeholder="Nguyễn Văn A"><small class="error" id="nameError"></small></label>
+                    <label>Email<input id="email" name="email" type="email" placeholder="you@example.com"><small class="error" id="emailError"></small></label>
+                </div>
+                <label>Lời nhắn<textarea id="message" name="message" rows="5" maxlength="500" placeholder="Hãy viết vài dòng..." required></textarea><small class="message-meta"><span class="error" id="messageError"></span><span id="charCount">0 / 500</span></small></label>
+                <button class="button button-primary" type="submit">Gửi lời nhắn ↗</button>
+                <p class="form-status" id="formStatus" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <a class="brand footer-brand" href="#home"><span class="brand-mark">VDA</span><strong>Vũ Duy Anh</strong></a>
+            <p>Học, xây dựng, chia sẻ.</p>
+        </div>
+        <p>© <span id="currentYear"></span> Vũ Duy Anh</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
