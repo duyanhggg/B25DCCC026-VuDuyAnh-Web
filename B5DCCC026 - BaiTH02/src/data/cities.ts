@@ -1,0 +1,68 @@
+import type { City } from '../types';
+
+export const CITIES: City[] = [
+  {
+    id: 'ha-noi',
+    name: 'Hà Nội',
+    region: 'Đồng bằng sông Hồng',
+    latitude: 21.0285,
+    longitude: 105.8542,
+    aliases: ['ha noi', 'hanoi', 'thu do'],
+  },
+  {
+    id: 'hai-phong',
+    name: 'Hải Phòng',
+    region: 'Duyên hải Bắc Bộ',
+    latitude: 20.8449,
+    longitude: 106.6881,
+    aliases: ['hai phong', 'haiphong', 'thanh pho hoa phuong do'],
+  },
+  {
+    id: 'hue',
+    name: 'Huế',
+    region: 'Miền Trung',
+    latitude: 16.4637,
+    longitude: 107.5909,
+    aliases: ['hue', 'thua thien hue', 'co do'],
+  },
+  {
+    id: 'da-nang',
+    name: 'Đà Nẵng',
+    region: 'Miền Trung',
+    latitude: 16.0544,
+    longitude: 108.2022,
+    aliases: ['da nang', 'danang', 'thanh pho dang song'],
+  },
+  {
+    id: 'nha-trang',
+    name: 'Nha Trang',
+    region: 'Nam Trung Bộ',
+    latitude: 12.2388,
+    longitude: 109.1967,
+    aliases: ['nha trang', 'khanh hoa'],
+  },
+  {
+    id: 'da-lat',
+    name: 'Đà Lạt',
+    region: 'Tây Nguyên',
+    latitude: 11.9404,
+    longitude: 108.4583,
+    aliases: ['da lat', 'dalat', 'lam dong', 'thanh pho ngan hoa'],
+  },
+  {
+    id: 'tp-hcm',
+    name: 'TP. Hồ Chí Minh',
+    region: 'Đông Nam Bộ',
+    latitude: 10.8231,
+    longitude: 106.6297,
+    aliases: ['ho chi minh', 'hcm', 'tphcm', 'tp hcm', 'sai gon', 'saigon', 'sg'],
+  },
+  {
+    id: 'can-tho',
+    name: 'Cần Thơ',
+    region: 'Đồng bằng sông Cửu Long',
+    latitude: 10.0452,
+    longitude: 105.7469,
+    aliases: ['can tho', 'cantho', 'tay do'],
+  },
+];
